@@ -9,6 +9,4 @@
 <br/>
  , ايضاً نساعد المبرمجين العرب في تشغيل بوتاتهم
 <hr>
-server: https://discord.gg/Hqv3AYZ 
-<br/>
-سيرفر: https://discord.gg/Hqv3AYZ
+[server | سيرفر](ttps://discord.gg/Hqv3AYZ)
