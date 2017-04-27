@@ -9,7 +9,11 @@
 <br/>
  , ايضاً نساعد المبرمجين العرب في تشغيل بوتاتهم
 <hr>
-~
-[سيرفر | server](https://discord.gg/Hqv3AYZ)
+~ <br/>
+[### server ###](https://discord.gg/Hqv3AYZ)
+<br/>
+[### سيرفرنا ###](https://discord.gg/Hqv3AYZ)
+
+<br/>
 ~
 <hr>
