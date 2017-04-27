@@ -10,4 +10,4 @@
  , ايضاً نساعد المبرمجين العرب في تشغيل بوتاتهم
 <hr>
 
-[سيرفرنا](ttps://discord.gg/Hqv3AYZ)
+[سيرفرنا](https://discord.gg/Hqv3AYZ)
