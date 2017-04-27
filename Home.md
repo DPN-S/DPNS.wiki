@@ -11,7 +11,4 @@
 <hr>
 
 [### server ###](https://discord.gg/Hqv3AYZ)
-
-<br/>
-
 [### سيرفرنا ###](https://discord.gg/Hqv3AYZ)
