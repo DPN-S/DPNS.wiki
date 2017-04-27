@@ -9,5 +9,7 @@
 <br/>
  , ايضاً نساعد المبرمجين العرب في تشغيل بوتاتهم
 <hr>
-
-[سيرفرنا](https://discord.gg/Hqv3AYZ)
+~
+[سيرفر | server](https://discord.gg/Hqv3AYZ)
+~
+<hr>
